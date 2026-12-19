@@ -1,5 +1,4 @@
-
-<h1 align="center">✨ Hey, I'm Kanishka 👋</h1>
+<h1 align="center">Hey, I'm Kanishka</h1>
 
 <h3 align="center">
   CSE (AI/ML) Student | Aspiring AI Engineer | Developer
@@ -15,25 +14,25 @@
 
 ---
 
-## 💫 About Me
+## About Me
 
-🎓 I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning.
+I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning.
 
-🌱 Currently learning **Python, React, Machine Learning, AI integration, and Full Stack Development.**
+Currently learning **Python, React, Machine Learning, AI integration, and Full Stack Development.**
 
-💡 Interested in building meaningful tech solutions and exploring innovative ideas.
+Interested in building meaningful tech solutions and exploring innovative ideas.
 
-👯 Looking to collaborate on **AI/ML projects, web applications, and hackathons.**
+Looking to collaborate on **AI/ML projects, web applications, and hackathons.**
 
-🧠 Passionate about learning new technologies and improving my problem-solving skills.
+Passionate about learning new technologies and improving my problem-solving skills.
 
-📍 India 🇮🇳
+Based in India.
 
-⚡ Fun fact: I overthink ideas until one becomes a project!
+Fun fact: I overthink ideas until one becomes a project!
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <p align="center">
   <a href="https://linkedin.com/in/kanishka-reddy-0630923a4">
@@ -49,7 +48,7 @@
 
 ---
 
-## 💻 Languages & Technologies
+## Languages & Technologies
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css,react,tailwind,nodejs,express,mysql,mongodb,git,github&theme=dark" alt="Tech Stack"/>
@@ -57,7 +56,7 @@
 
 ---
 
-## 🤖 AI & Machine Learning
+## AI & Machine Learning
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,sklearn&theme=dark" alt="AI and ML Technologies"/>
@@ -65,7 +64,7 @@
 
 ---
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kanishkareddy2225&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" height="165" alt="GitHub Stats"/>
@@ -79,9 +78,9 @@
 ---
 
 <p align="center">
-  <b>Building my skills, one commit at a time. 🚀</b>
+  <b>Building my skills, one commit at a time.</b>
 </p>
 
 <p align="center">
-  <i>Thanks for visiting my profile! ✨</i>
+  <i>Thanks for visiting my profile!</i>
 </p>
